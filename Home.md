@@ -108,7 +108,7 @@ We recommend using [MetaPathways](https://github.com/hallamlab/MetaPathways2) - 
 FLASH, in our opinion is a very well implemented software. It's fast and easy to install
 
 2. Why FGS+
-FGS+ is fast! and when processing large data, speed is important 
+FGS+ is fast! and when processing large data, speed is important. Let us know if you need a version of SOFA compatible with other versions of FGS. 
 
 3. Why LAST?
-again it's ~80t times faster than BLAST and with the implementation found [here](https://github.com/dongjaek/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output
+again it's ~80t times faster than BLAST and with the implementation found [here](https://github.com/dongjaek/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
