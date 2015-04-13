@@ -105,9 +105,9 @@ We recommend using [MetaPathways](https://github.com/hallamlab/MetaPathways2) - 
 ## FAQ
 
 **1. Why FLASH?**
-FLASH, in our opinion is a very well implemented software. It's fast and easy to install
+FLASH, in our opinion is a very well implemented software. It's fast and easy to install.
 
-**2. Why FGS+**
+**2. Why FGS+?**
 FGS+ is fast! and when processing large data, speed is important. Let us know if you need a version of SOFA compatible with other versions of FGS. 
 
 **3. Why LAST?**
