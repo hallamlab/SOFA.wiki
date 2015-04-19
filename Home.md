@@ -8,6 +8,7 @@ SOFA: Short-ORF Functional Annotation Pipeline
 ###### [Running SOFA](#running-sofa-1)
 ###### [Downstream Analysis](#downstream-analysis-1)
 ###### [FAQ](#faq-1)
+###### [References](#references-1)
 
 
 ## Overview
@@ -114,3 +115,5 @@ FGS+ is fast! and when processing large data, speed is important. Let us know if
 
 **3. Why LAST?**
 again it's ~80 times faster than BLAST and with the implementation found [here](https://github.com/dongjaek/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
+
+## References
