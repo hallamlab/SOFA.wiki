@@ -20,7 +20,7 @@ SOFA has the following dependencies:
 
 - Python 2.7 (modules optparse, sys, re, csv, traceback, pickle, os, glob)
 - [FLASH](http://ccb.jhu.edu/software/FLASH/) - the [manual](https://github.com/genome-vendor/FLASH/blob/master/MANUAL) and the [paper](http://www.ncbi.nlm.nih.gov/pubmed/21903629)
-- [FragGeneScan+](https://github.com/MetaMixis/FragGeneScanPlus) - a threaded version of FGS that is 5 times faster using 1 thread and 50 times faster using 8 hyper threaded cores
+- [FragGeneScan+](https://github.com/dongjaek/FragGeneScan) - a threaded version of FGS that is 5 times faster using 1 thread and 50 times faster using 8 hyper threaded cores
 - [LAST](https://github.com/dongjaek/LAST) - A version of LAST that has been adapted to produce BLAST like tabular output and provide BLAST like e-values and bit-scores 
 - a reference database. We recommend using the [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) database clustered at 85% similarity
 
