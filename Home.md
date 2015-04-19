@@ -24,6 +24,8 @@ SOFA has the following dependencies:
 - [LAST](https://github.com/dongjaek/LAST) - A version of LAST that has been adapted to produce BLAST like tabular output and provide BLAST like e-values and bit-scores 
 - a reference database. We recommend using the [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) database clustered at 85% similarity
 
+Source code for the binaries required by SOFA are included as separate directories in the project root directory. Please run make in the project root directory to generate the required binaries. The most recently versions of the required binaries can be found in the aforementioned repositories
+
  
 ## Running SOFA
 
