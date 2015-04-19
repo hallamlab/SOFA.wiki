@@ -117,5 +117,5 @@ FGS+ is fast! and when processing large data, speed is important. Let us know if
 again it's ~80 times faster than BLAST and with the implementation found [here](https://github.com/dongjaek/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
 
 ## References
-[FLASH: Fast length adjustment of short reads to improve genome assemblies. T. Magoc and S. Salzberg. Bioinformatics 27:21 (2011), 2957-63.](http://ccb.jhu.edu/software/FLASH/FLASH-reprint.pdf)
-[Adaptive seeds tame genomic sequence comparison. SM Kielbasa, R Wan, K Sato, P Horton, MC Frith, Genome Research 2011.](http://genome.cshlp.org/content/early/2011/02/04/gr.113985.110)
+* [FLASH: Fast length adjustment of short reads to improve genome assemblies. T. Magoc and S. Salzberg. Bioinformatics 27:21 (2011), 2957-63.](http://ccb.jhu.edu/software/FLASH/FLASH-reprint.pdf)
+* [Adaptive seeds tame genomic sequence comparison. SM Kielbasa, R Wan, K Sato, P Horton, MC Frith, Genome Research 2011.](http://genome.cshlp.org/content/early/2011/02/04/gr.113985.110)
