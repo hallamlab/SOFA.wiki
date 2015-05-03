@@ -22,7 +22,7 @@ SOFA has the following dependencies:
 - Python 2.7 (modules optparse, sys, re, csv, traceback, pickle, os, glob)
 - [FLASH](http://ccb.jhu.edu/software/FLASH/) - the [manual](https://github.com/genome-vendor/FLASH/blob/master/MANUAL) and the [paper](http://www.ncbi.nlm.nih.gov/pubmed/21903629)
 - [FragGeneScan+](https://github.com/hallamlab/FragGeneScanPlus) - a threaded version of FGS that is 5 times faster using 1 thread and 50 times faster using 8 hyper threaded cores
-- [LAST](https://github.com/dongjaek/LAST) - A version of LAST that has been adapted to produce BLAST like tabular output and provide BLAST like e-values and bit-scores 
+- [LAST](https://github.com/hallamlab/LAST) - A version of LAST that has been adapted to produce BLAST like tabular output and provide BLAST like e-values and bit-scores 
 - a reference database. We recommend using the [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) database clustered at 85% similarity
 
 Source code for the binaries required by SOFA are included as separate directories in the project root directory. Please run make in the project root directory to generate the required binaries. The most recent versions of the required binaries can be found in the aforementioned repositories
@@ -114,7 +114,7 @@ FLASH, in our opinion, is a very well implemented software. It's fast, easy to i
 FGS+ is fast! and when processing large data, speed is important. Let us know if you need a version of SOFA compatible with other versions of FGS. 
 
 **3. Why LAST?**
-again it's ~80 times faster than BLAST and with the implementation found [here](https://github.com/dongjaek/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
+again it's ~80 times faster than BLAST and with the implementation found [here](https://github.com/hallamlab/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
 
 ## References
 * [FLASH: Fast length adjustment of short reads to improve genome assemblies. T. Magoc and S. Salzberg. Bioinformatics 27:21 (2011), 2957-63.](http://ccb.jhu.edu/software/FLASH/FLASH-reprint.pdf)
