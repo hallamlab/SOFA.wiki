@@ -116,6 +116,10 @@ FGS+ is fast! and when processing large data, speed is important. Let us know if
 **3. Why LAST?**
 again it's ~80 times faster than BLAST and with the implementation found [here](https://github.com/hallamlab/LAST) the user can specify the bit-Score and e-value cutoff and produce BLAST like tabular output. Let us know if you need a version of SOFA compatible with other versions of LAST.
 
+**4. Large SOFA Outputs?**
+
+Large SOFA outputs, a list of ORFs, can cause functional annotation with LAST to fail. Alternative annotation methods like DIAMOND can be used as a work-around. To do this make sure your DIAMOND output is in a tab delimited files, renamed to LASTout.txt files. And paired gff files to be created from MetaPathways RefScores files, with a companion utility script [my_script.py](). SOFA mapping file from Stage 2 should be renamed to `mapping.txt` and provided to MetaPathways in the `preprocessed/` directory of the output. 
+
 ## References
 * [FLASH: Fast length adjustment of short reads to improve genome assemblies. T. Magoc and S. Salzberg. Bioinformatics 27:21 (2011), 2957-63.](http://ccb.jhu.edu/software/FLASH/FLASH-reprint.pdf)
 * [Adaptive seeds tame genomic sequence comparison. SM Kielbasa, R Wan, K Sato, P Horton, MC Frith, Genome Research 2011.](http://genome.cshlp.org/content/early/2011/02/04/gr.113985.110)
