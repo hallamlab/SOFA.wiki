@@ -30,7 +30,7 @@ Source code for the binaries required by SOFA are included as separate directori
  
 ## Running SOFA
 
-You can see the following messages by running "python SOFA1.1.py -h":
+You can see the following messages by running "python SOFA1.2.py -h":
 
 This script takes an interleaved FASTQ file and uses the SOFA pipeline:
 
@@ -47,7 +47,7 @@ This script takes an interleaved FASTQ file and uses the SOFA pipeline:
                         If both the reads of a pairs have hits with the same protein function then
                         one of the reads is removed. The final ORFs are in a .FINAL.faa file
 
-Usage: SOFA1.1.py -i <inputfolder> -s <sampleName> -o <outputFolder> --FlashExec <FLASH_executable>
+Usage: SOFA1.2.py -i <inputfolder> -s <sampleName> -o <outputFolder> --FlashExec <FLASH_executable>
        --FragGeneScanExec <FragGeneScan_executable> --LASTExec <LAST_executable> --stage s 
        (optional flags: --tempdirs t --bitScore bs  --evalue ev --tempdirs <tempdirs>)
 
@@ -97,7 +97,7 @@ SOFA will produce a folder with the name specified in the -o option. Inside this
 
 Here is an example:
 
-python SOFA1.1.py -i /PATH/TO/INPUT/FOLDER -s samplename -o /PATH/TO/OUTPUT/FOLDER --FlashExec /PATH/TO/FLASH-1.2.11/flash --LASTExec /PATH/TO/LAST/lastal --refdb /PATH/TO/Refdb --FragGeneScanExec /PATH/TO/FGS+/FGS+ --threads 8 --bitScore 20 --evalue 0.000001 --stage 1 --stage 2 --stage 3 --stage 4
+python SOFA1.2.py -i /PATH/TO/INPUT/FOLDER -s samplename -o /PATH/TO/OUTPUT/FOLDER --FlashExec /PATH/TO/FLASH-1.2.11/flash --LASTExec /PATH/TO/LAST/lastal --refdb /PATH/TO/Refdb --FragGeneScanExec /PATH/TO/FGS+/FGS+ --threads 8 --bitScore 20 --evalue 0.000001 --stage 1 --stage 2 --stage 3 --stage 4
 
 ## Downstream Analysis
 
